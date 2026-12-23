@@ -1,0 +1,1 @@
+export { signIn as proxy } from "@/auth";
